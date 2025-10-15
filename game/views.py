@@ -80,7 +80,7 @@ def game_view(request, game_id=None):
         'board_range': range(3)
     }
     
-    return render(request, 'tictactoe.html', context)
+    return render(request, 'index.html', context)
 
 def new_game(request):
     """Creates a new game and redirects to its view."""
